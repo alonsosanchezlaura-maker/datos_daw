@@ -43,3 +43,12 @@ La información es el resultado de procesar y organizar esos datos para que teng
 
 ## 8) Diagrama 
 `Usuario` → `App` → `Base de datos` → `Procesamiento` → `Análisis` → `Decisión`
+
+## 9) Problemas y soluciones 
+- **Problema 1 (Datos incompletos):** Registros donde falta la ubicación del usuario porque el GPS estaba apagado.
+- **Solución 1 (Limpieza/Estimación):** Usar la dirección IP para asignar una región aproximada y no dejar el campo vacío.
+- **Problema 2 (Datos erróneos):** El sistema registra duraciones negativas o imposibles debido a un bug en la app móvil.
+- **Solución 2 (Validación):** Implementar reglas de validación en la entrada que descarten cualquier registro que no cumpla con los rangos lógicos (ej. tiempo > 0).
+
+## 10) Fuente oficial 
+- **Enlace:** [Qué es el análisis de datos - Oracle España](https://www.oracle.com/es/big-data/what-is-data-analytics/)
