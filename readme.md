@@ -57,4 +57,27 @@
 - Decisión:
   Reordenar el catálogo del usuario automáticamente.
 
+## 7) Tabla
+Concepto,Función
+Big Data,Almacenamiento y gestión de los datos masivos del historial.
+Análisis,Descubrimiento de tendencias de consumo generales.
+ML/DL,Predicción de qué contenido gustará más a un perfil concreto.
+IA,Personalización autónoma de la interfaz del usuario.
+
+## 8) Diagrama
+Usuario → Interacción (Datos) → Ingesta en Hadoop/Cloud (Big Data) → Limpieza (Análisis) → Entrenamiento de modelos (ML/DL) → Sistema Experto (IA) → Recomendación personalizada (Decisión)
+## 9) Problemas
+- Problema 1:
+  Datos corruptos o incompletos por fallos de conexión.
+- Solución 1:
+  Implementar etapas de validación de datos (data cleaning) en el procesamiento.
+  
+- Problema 2:
+  Sesgo de burbuja (el usuario solo recibe lo mismo siempre).
+- Solución 2:
+  Introducir algoritmos de "exploración" que sugieran contenido aleatorio popular para diversificar.
+
+## 10) Fuente
+- Enlace:
+  IBM - What is Big Data?
 
