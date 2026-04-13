@@ -58,9 +58,11 @@
   Reordenar el catálogo del usuario automáticamente.
 
 ## 7) Tabla
-Concepto/Función
+- Concepto:
 Big Data,Almacenamiento y gestión de los datos masivos del historial.
-Análisis,Descubrimiento de tendencias de consumo generales./ ML/DL,Predicción de qué contenido gustará más a un perfil concreto.
+Análisis,Descubrimiento de tendencias de consumo generales. 
+- Función
+ML/DL,Predicción de qué contenido gustará más a un perfil concreto.
 IA,Personalización autónoma de la interfaz del usuario.
 
 ## 8) Diagrama
